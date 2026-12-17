@@ -1,4 +1,4 @@
-# Práctica 09 · inicio
+# Práctica 09 · repetir
 
 ## Qué es
 Práctica integradora de Git con ramas, conflicto y .gitignore.
